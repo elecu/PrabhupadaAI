@@ -1,6 +1,6 @@
 # Prabhupada RAG Bot
 
-Ask a question in English and get an answer taken from the books, lectures, conversations and letters of
+Ask a question and get an answer taken from the books, lectures, conversations and letters of
 A.C. Bhaktivedanta Swami Prabhupāda, with a link to every source. It answers on a laptop with a 4 GB
 graphics card, using open models that run locally. Only the search index was computed elsewhere, on a GPU in Google Colab.
 
@@ -80,7 +80,7 @@ Things that measuring taught me:
 - Some false details get past the checker: in a test with 20 altered sentences it missed 5. The sources are linked so
   that they can be checked.
 - In the test of 27 questions it leaves out about a third of the key ideas that a full answer would have.
-- English only for now, and not open to the public.
+- Not open to the public yet.
 
 ## Texts and rights
 
