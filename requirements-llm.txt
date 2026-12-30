@@ -1,5 +1,0 @@
-# Optional (local GGUF via llama.cpp)
-llama-cpp-python>=0.3.0
-
-# Optional (OpenAI)
-openai>=1.40.0
